@@ -9,7 +9,7 @@
 ### Visuals & Environment
 
 - **Realistic visual scaling of units, buildings and environments.** High-resolution terrain and skybox textures.
-- **Terrain deformation, destructible props, and physics-based platforming mechanics.** Dynamic skylight and weather simulation.
+- **Terrain deformation, destructible props, and physics-based platforming mechanics.** Hydraulic surface erosion, dynamic skylight and weather simulation.
 
 ### Matchmaking
 
