@@ -3,7 +3,7 @@
 ### Key Features
 
 - Assume control of individual units in **third-person**, **first-person** and **VR** using KBM or gamepad.
-- **Procedural map generation**, realistic planet surfaces and a persistent world. Cross-session account progression features.
+- **Procedural map generation**, weathered terrain, and a persistent multiplayer world. Cross-session account progression features.
 - **Real-time planet-scale combat**, permanent base expansion, and live territorial contention. **P2P** play, offline base defense features, AI automation and more.
 
 
