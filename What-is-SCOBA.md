@@ -14,4 +14,5 @@
 
 ### Matchmaking
 
--
+- **Self-hosted realms and servers (requires public IP address or VPN)** through [aiarena](https://github.com/orgs/aiarena/repositories) (up to 8 players per match).
+- **Custom SCOBA Link launcher app and a managed VPN service** (available on self-hosted realms and on scoba.link as a public service).
